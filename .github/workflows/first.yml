@@ -8,11 +8,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         
-      - name: welcome msg
-        run: echo "welcome"
+      - name: do stuff
+        run: |
+          echo "welcome"
 
-      - name: list files
-        run: ls
+          ls
 
-      - name: Read file
-        run: cat README.md
+          cat README.md
+
+      - name: cowsay
+        run: cowsay -f dragon "Hello, I am going to eat you now"
