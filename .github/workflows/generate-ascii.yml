@@ -1,0 +1,13 @@
+name: generate ascii artwork
+on: push
+
+jobs: 
+    ascii_job:
+        runs-on: ubuntu-latest
+        steps: 
+            - name: checkout-repo
+              uses: actions/checkout@v7
+            - name:  install cowsay
+              run: sudo apt-get install cowsay -y
+            - name: cowsay
+              run: cowsay -f dragon "Hello, I am going to eat you now"

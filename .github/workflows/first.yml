@@ -16,5 +16,3 @@ jobs:
 
           cat README.md
 
-      - name: cowsay
-        run: cowsay -f dragon "Hello, I am going to eat you now"
